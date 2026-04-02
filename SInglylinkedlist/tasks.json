@@ -1,0 +1,24 @@
+{
+    "tasks": [
+        {
+            "id": 3,
+            "title": "skincare",
+            "status": "pending"
+        },
+        {
+            "id": 2,
+            "title": "bersih bersih",
+            "status": "pending"
+        },
+        {
+            "id": 1,
+            "title": "tugas DS",
+            "status": "doing"
+        },
+        {
+            "id": 4,
+            "title": "cukur rambut",
+            "status": "pending"
+        }
+    ]
+}
